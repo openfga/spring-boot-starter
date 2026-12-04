@@ -6,6 +6,8 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    cooldown:
+      default-days: 7
     ignore:
       - dependency-name: "gradle/actions/setup-gradle"
         versions: [">= 6.0.0, < 6.1.0"]
@@ -21,6 +23,8 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    cooldown:
+      default-days: 7
     groups:
       dependencies:
         patterns:
@@ -37,6 +41,8 @@ updates:
     schedule:
       interval: "weekly"
       day: "monday"
+    cooldown:
+      default-days: 7
     groups:
       dependencies:
         patterns:
